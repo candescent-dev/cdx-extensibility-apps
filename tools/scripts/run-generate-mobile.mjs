@@ -83,7 +83,7 @@ export function formatFiIdForNxArgv(scope) {
 function usage() {
   console.error(`Usage: node tools/scripts/run-generate-mobile.mjs <generator> [nx args...]
 
-Generators: generate | widget | feature | list
+Generators: generate | widget | feature | aspect | list
 `);
 }
 
@@ -147,7 +147,7 @@ function syncMobileSandboxIfNeeded() {
 
 function main() {
   const generator = process.argv[2];
-  const allowed = new Set(['generate', 'widget', 'feature', 'list']);
+  const allowed = new Set(['generate', 'widget', 'feature', 'aspect', 'list']);
   if (!generator || !allowed.has(generator)) {
     usage();
     process.exit(1);
@@ -179,7 +179,8 @@ function main() {
     process.exit(result.status ?? 1);
   }
 
-  if (generator !== 'list') {
+  // Aspects add no workspace packages, so the lockfile and mobile sandbox stay as they are.
+  if (generator !== 'list' && generator !== 'aspect') {
     const lockfileStatus = syncRootLockfileIfPnpmWorkspace();
     if (lockfileStatus !== 0) {
       process.exit(lockfileStatus);

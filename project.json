@@ -44,6 +44,27 @@
         "forwardAllArgs": true
       }
     },
+    "generate-mobile-aspect": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "node tools/scripts/run-generate-mobile.mjs aspect",
+        "forwardAllArgs": true
+      }
+    },
+    "list-mobile-aspect-templates": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "node tools/scripts/run-generate-mobile.mjs list --extensionType=aspect",
+        "forwardAllArgs": true
+      }
+    },
+    "generate-web-aspect": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "nx g @cdx-extensions/extension-generator-web:aspect",
+        "forwardAllArgs": true
+      }
+    },
     "local-registry": {
       "executor": "@nx/js:verdaccio",
       "options": {

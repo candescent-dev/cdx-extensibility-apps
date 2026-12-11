@@ -22,7 +22,7 @@ Test them in the **OLB Web Playground**, the real host shell at **http://localho
 pnpm run create-aspect:web
 ```
 
-Pick a template and a Sector from the menus, and type a name. Then choose how to set it up:
+Pick a template and type a name. Sector stays retail unless you pass `--sector`. Then choose how to set it up:
 
 - **Quick start** (the default): uses the template's defaults, and asks only for what has no default (your UI page URL). There is no web preview to change them in later, so edit `metadata.json`, or submit asks for anything still missing.
 - **Answer each setting now**: one question per setting, with the default already filled in (edit it, or press Enter to keep it). The OIDC client id and redirect URL go together: set one and you are asked for the other. You review everything before anything is written.

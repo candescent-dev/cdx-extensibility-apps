@@ -39,7 +39,8 @@
   },
   "pnpm": {
     "overrides": {
-      "react-devtools-core>shell-quote": "-"
+      "react-devtools-core>shell-quote": "-",
+      "cross-spawn": "7.1.1"
     }
   }
 }

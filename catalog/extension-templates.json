@@ -16,6 +16,20 @@
         "minGeneratorVersion": "1.0.0"
       },
       {
+        "id": "chatbot",
+        "name": "Chatbot",
+        "description": "Partner-delegated mobile chatbot FAB with optional sign-in.",
+        "category": "engagement",
+        "type": "aspect",
+        "source": {
+          "type": "npm",
+          "package": "@cdx-extensions/extension-template-mobile-aspect-chatbot",
+          "version": "1.1.0"
+        },
+        "minGeneratorVersion": "1.0.0",
+        "platform": "mobile"
+      },
+      {
         "id": "credit-score",
         "name": "Credit Score",
         "description": "Financial widget with score gauge, factor breakdown, and history.",
@@ -40,6 +54,20 @@
           "version": "1.1.0"
         },
         "minGeneratorVersion": "1.0.0"
+      },
+      {
+        "id": "modal",
+        "name": "Modal",
+        "description": "Partner-delegated bottom-sheet modal aspect for mobile V2.",
+        "category": "engagement",
+        "type": "aspect",
+        "source": {
+          "type": "npm",
+          "package": "@cdx-extensions/extension-template-mobile-aspect-modal",
+          "version": "1.1.0"
+        },
+        "minGeneratorVersion": "1.0.0",
+        "platform": "mobile"
       },
       {
         "id": "sdk-integration-demo",
@@ -72,6 +100,20 @@
         "minGeneratorVersion": "2.0.0"
       },
       {
+        "id": "chatbot",
+        "name": "Chatbot",
+        "description": "Home chatbot with OIDC sign-in. Host-immediate launcher on Home.",
+        "category": "engagement",
+        "type": "aspect",
+        "platform": "web",
+        "source": {
+          "type": "npm",
+          "package": "@cdx-extensions/extension-template-web-aspect-chatbot",
+          "version": "1.1.0"
+        },
+        "minGeneratorVersion": "1.2.0"
+      },
+      {
         "id": "credit-score",
         "name": "Credit Score",
         "description": "CDX web widget template (credit-score).",
@@ -85,19 +127,6 @@
         "minGeneratorVersion": "1.0.0"
       },
       {
-        "id": "qa-automation",
-        "name": "Qa Automation",
-        "description": "CDX web widget template (qa-automation).",
-        "category": "SDK-integration-demo",
-        "type": "widget",
-        "source": {
-          "type": "npm",
-          "package": "@cdx-extensions/extension-template-web-qa-automation",
-          "version": "1.1.0"
-        },
-        "minGeneratorVersion": "1.0.0"
-      },
-      {
         "id": "investmentportfolio",
         "name": "Investmentportfolio",
         "description": "CDX web widget template (investmentportfolio).",
@@ -106,6 +135,33 @@
         "source": {
           "type": "npm",
           "package": "@cdx-extensions/extension-template-web-investmentportfolio",
+          "version": "1.1.0"
+        },
+        "minGeneratorVersion": "1.0.0"
+      },
+      {
+        "id": "modal",
+        "name": "Modal",
+        "description": "Host-immediate card activation banner with OIDC on Home.",
+        "category": "engagement",
+        "type": "aspect",
+        "platform": "web",
+        "source": {
+          "type": "npm",
+          "package": "@cdx-extensions/extension-template-web-aspect-modal",
+          "version": "1.1.0"
+        },
+        "minGeneratorVersion": "1.2.0"
+      },
+      {
+        "id": "qa-automation",
+        "name": "Qa Automation",
+        "description": "CDX web widget template (qa-automation).",
+        "category": "SDK-integration-demo",
+        "type": "widget",
+        "source": {
+          "type": "npm",
+          "package": "@cdx-extensions/extension-template-web-qa-automation",
           "version": "1.1.0"
         },
         "minGeneratorVersion": "1.0.0"

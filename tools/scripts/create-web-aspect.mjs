@@ -13,7 +13,7 @@
  *   metadata.json        submission metadata (Developer Console fields), used by the PR
  *   template.json        the template schema, so submit can ask for anything still missing
  *
- * Asks for a template, a name and a sector, then offers a quick start (the template defaults, plus
+ * Asks for a template and a name, then offers a quick start (the template defaults, plus
  * anything without a default, such as the UI page URL) or one question per setting with a review
  * before anything is written. There is no web preview: try it in the OLB web playground.
  *
@@ -335,15 +335,12 @@ export async function runCreateAspect(argv) {
     }
     template = forKey(template, scriptKeyFor(name));
 
-    // Sector: a menu, Retail first.
+    // Sector is not asked. Omit --sector and the template default (retail) is used.
     let sector = args.sector;
     if (sector && !SECTORS.some((x) => x.value === sector)) {
-      if (!p) throw new Error('Sector must be RETAIL or BUSINESS.');
-      p.log(`  Sector "${sector}" is not RETAIL or BUSINESS.`);
-      sector = undefined;
+      throw new Error('Sector must be RETAIL or BUSINESS.');
     }
-    if (!sector)
-      sector = p ? SECTORS[await p.choose('Sector', SECTORS)].value : 'RETAIL';
+    if (!sector) sector = 'RETAIL';
 
     const values = defaultAnswers(template);
     for (const [k, v] of Object.entries(args.set)) {

@@ -24,7 +24,7 @@ Read [ARCHITECTURE.md](ARCHITECTURE.md) first. It covers who does what (app, asp
 pnpm run create-aspect:mobile
 ```
 
-Pick a template and a Sector from the menus, and type a name. Then choose how to set it up:
+Pick a template and type a name. Sector stays retail unless you pass `--sector`. Then choose how to set it up:
 
 - **Quick start** (the default): creates the aspect with the template's defaults. Change them later in the preview (**Customize**, then **Save**).
 - **Answer each setting now**: one question per setting, with the default already filled in (edit it, or press Enter to keep it). Customer sign-in and the advanced settings are skipped unless you choose to change them. You review everything before anything is written.

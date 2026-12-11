@@ -42,6 +42,12 @@ export async function hostedLoaderHash(url) {
       problem: `${url} redirected to a non-https URL (${finalUrl}).`,
     };
   }
+  if (new URL(finalUrl).href !== new URL(url).href) {
+    return {
+      ok: false,
+      problem: `${url} redirected to ${finalUrl}. Submit stores this URL with its SRI, so pass the final https URL.`,
+    };
+  }
   if (!res.ok) {
     return { ok: false, problem: `${url} returned HTTP ${res.status}.` };
   }

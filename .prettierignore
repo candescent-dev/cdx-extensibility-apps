@@ -5,3 +5,5 @@
 /.nx/workspace-data
 # Published static loaders are pinned by SRI: reformatting changes their hash
 /samples/mobile/aspects/*/*.v[0-9]*.js
+/templates/*/dev/aspect/*/static-loader.js
+/templates/mobile/template/aspect/*/mobile/static-loader.v[0-9]*.js

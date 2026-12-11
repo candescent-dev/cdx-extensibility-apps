@@ -252,7 +252,7 @@ pnpm run submit-to-fi -- \
 | `@cdx-extensions/di-sdk`                  | 1.1.7      |
 | `@cdx-extensions/di-sdk-web`              | 2.1.8      |
 | `@cdx-extensions/di-sdk-types`            | 1.1.8      |
-| `@cdx-extensions/widget-template-web`     | 1.1.6      |
+| `@cdx-extensions/widget-template-web`     | 1.1.7      |
 
 ### Mobile (React Native packages)
 
@@ -265,7 +265,7 @@ pnpm run submit-to-fi -- \
 | `@cdx-extensions/di-sdk-mobile`           | 2.1.9                |
 | `@cdx-extensions/di-sdk-types`            | 1.1.8                |
 | `@cdx-extensions/extension-generator-mobile` | 1.1.6             |
-| `@cdx-extensions/widget-template-mobile`  | 1.1.12               |
+| `@cdx-extensions/widget-template-mobile`  | 1.1.13              |
 | `axios`                                   | 1.19.0               |
 | `axios-mock-adapter`                      | ^2.1.0               |
 > **⚠️ WARNING: Do not add dependencies without approval**

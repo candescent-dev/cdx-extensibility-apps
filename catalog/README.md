@@ -59,6 +59,19 @@ Output: `widgets/mobile/<name>/` or `features/mobile/<name>/` depending on templ
 
 `generate-mobile-extensions` lists only extension types present in the catalog.
 
+### Aspect templates (one-click)
+
+| Command | Why |
+|---------|-----|
+| `pnpm exec nx g @cdx-extensions/extension-generator-web:aspect` | Interactive web aspect |
+| `pnpm exec nx run generate-mobile-aspect` | Interactive mobile aspect |
+| `pnpm exec nx g @cdx-extensions/extension-generator-web:aspect --template=chatbot --name=chatbot-web --sector=retail --no-interactive` | Web chatbot, developer-hub-prefilled metadata |
+| `pnpm exec nx g @cdx-extensions/extension-generator-web:aspect --template=modal --name=modal-web --sector=business --no-interactive` | Web modal |
+| `pnpm exec nx run generate-mobile-aspect -- --template=chatbot --name=chatbot-mobile --sector=retail --no-interactive` | Mobile chatbot |
+| `pnpm exec nx run generate-mobile-aspect -- --template=modal --name=modal-mobile --sector=business --no-interactive` | Mobile modal |
+
+Output: `aspects/web/<name>/` or `aspects/mobile/<name>/`. No FI Id is needed. OIDC is optional: add `--oidcClientId=<id> --redirectUrl=https://...` (both or neither). Requires generator 1.2.0+.
+
 Re-fetch catalog and overlays after platform publishes:
 
 ```bash

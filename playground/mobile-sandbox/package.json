@@ -39,7 +39,8 @@
       "image-size": "2.0.2",
       "metro>image-size": "1.2.1",
       "postcss": "8.5.25",
-      "react-devtools-core>shell-quote": "-"
+      "react-devtools-core>shell-quote": "-",
+      "cross-spawn": "7.1.1"
     }
   }
 }

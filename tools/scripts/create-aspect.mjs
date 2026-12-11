@@ -13,7 +13,7 @@
  *   metadata.json    submission metadata (Developer Console fields), used by the preview and the PR
  *   template.json    the template schema, so submit can ask for anything still missing
  *
- * Asks for a template, a name and a sector, then offers a quick start (the template defaults, changed
+ * Asks for a template and a name, then offers a quick start (the template defaults, changed
  * later in the preview) or one question per setting with a review before anything is written. It
  * can then open the preview with the new aspect selected.
  *
@@ -354,15 +354,12 @@ async function main() {
       name = await p.ask(nameQuestion, '', error);
     }
 
-    // Sector: a menu, Retail first.
+    // Sector is not asked. Omit --sector and the template default (retail) is used.
     let sector = args.sector;
     if (sector && !SECTORS.some((x) => x.value === sector)) {
-      if (!p) throw new Error('Sector must be RETAIL or BUSINESS.');
-      p.log(`  Sector "${sector}" is not RETAIL or BUSINESS.`);
-      sector = undefined;
+      throw new Error('Sector must be RETAIL or BUSINESS.');
     }
-    if (!sector)
-      sector = p ? SECTORS[await p.choose('Sector', SECTORS)].value : 'RETAIL';
+    if (!sector) sector = 'RETAIL';
 
     // Start from the template defaults (the local UI page default pointing at this aspect's copy).
     const values = {};
